@@ -1,0 +1,137 @@
+nav #FBF9F4
+
+background #FBF9F4
+
+slides #F0EEE9
+
+slide 2 #F5F3EE
+
+big slide #FFFFFF
+
+
+INICIO
+http://10.10.1.4:5500/index.html
+Servicios
+http://10.10.1.4:5500/servicios.html#
+
+<nav class="navbar bg-dark border-bottom border-body navbar-expand-lg"  data-bs-theme="dark" >
+        <div class="container-fluid">
+            <img src="img/hojas (1).png" alt="png">
+          <a class="navbar-brand" href="#">Cúspide Gastronómico</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarText" >
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Servicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Acerca de</a>
+              </li>
+            </ul>
+            <span class="navbar-text">
+                <button class="btn btn-dark" type="submit">Reserva</button>
+            </span>
+          </div>
+        </div>
+      </nav>
+
+carrucel más main
+<!-- Carrucel -->
+
+  <div id="Slider1" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#Slider1" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#Slider1" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="height: 500px; object-fit: cover">
+        <img src="img/descarga.jpg" class="d-block w-100" alt="..." />
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50">
+          <h5>Santuario en las Alturas</h5>
+          <p>Una experiencia culinaria rodeada de la majestuosidad de los picos nevados.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/images.jpg" style="height: 500px; object-fit: cover" class="d-block w-100"
+          alt="..." />
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50">
+          <h5>Santuario en las Alturas</h5>
+          <p>Una experiencia culinaria rodeada de la majestuosidad de los picos nevados.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#Slider1" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#Slider1" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- main -->
+
+  <div class="d-flex justify-content-center">
+    <h5 class="mt-6">NUESTRA ESENCIA</h5> 
+  </div>
+
+  <h1 class="d-flex justify-content-center mt-5">La cumbre del sabor</h1>
+
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col">
+      <div class="card h-500">
+        <img src="img/vista-a-la-colina (1).png" class="card-img-top" alt="..." style="height: 500px; object-fit: cover">
+        <div class="card-body">
+          <h5 class="card-title">Vistas Parorámicas</h5>
+          <p class="card-text">Disfrute de un entrono inigualable donde las nubes rozan sus ventanas mientras degusta lo mejor de nuestra carta.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="img/cubiertos.png" class="card-img-top" alt="..." style="height: 500px; object-fit: cover">
+        <div class="card-body">
+          <h5 class="card-title">Cocina de Autor</h5>
+          <p class="card-text">Fusionams técnicas modernas con ingredientes de montaña para crear platos que cuentan una historia en cada bocado.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="img/inclusivo.png" class="card-img-top" alt="..." style="height: 500px; object-fit: cover">
+        <div class="card-body">
+          <h5 class="card-title">Ambiente Acogedor</h5>
+          <p class="card-text">Un refugio de lujo diseñado con materiales nobles, ,adera y fuego para garantizar su máximo confort.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center">
+    <img src="img/images__1_-removebg-preview.png" class="rounded" alt="...">
+  </div>
+    <h1 class="d-flex justify-content-center">"En Cúspide, no solo servimos comida; ofrecemos un santuario donde la gastronomía se encuentra con el cielo"</h1>
+    <h5 class="d-flex justify-content-center">-Chef  Ejercutivo de la Casa</h5>
+
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+    
+    footer
+
+        <footer class="container-fluid">
+      <h4>Cúspide Gastronómico</h4>
+      <p>© 2026 Cúspide gastronomía. Excelente en la Cumbre</p>
+      <p>Privacidad</p>
+      <p>Soporte</p>
+      <p>Soporte</p>
+    </footer>
